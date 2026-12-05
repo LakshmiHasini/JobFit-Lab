@@ -11,6 +11,7 @@ import { readResumeFile } from './lib/resume';
 import { ResumeChangeReview } from './ResumeChangeReview';
 
 function scanApi<T>(path: string, body?: unknown): Promise<T> {
+
   return api<T>('/resume-scans' + path, body);
 }
 
