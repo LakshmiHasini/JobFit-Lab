@@ -18,6 +18,7 @@ type Accepted = {
   passageAfter: string;
   delta: number | null;
   undone: boolean;
+  
 };
 
 export function ResumeChangeReview({
