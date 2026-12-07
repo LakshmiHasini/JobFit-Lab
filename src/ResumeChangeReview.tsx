@@ -22,6 +22,7 @@ type Accepted = {
 };
 
 export function ResumeChangeReview({
+  
   snapshot,
   text,
   job,
