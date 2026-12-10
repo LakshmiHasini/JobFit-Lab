@@ -34,6 +34,7 @@ type QuizResult = {
 export type StudioPage =
   'profile' | 'github' | 'builder' | 'preparation' | 'resume' | 'ats' | 'practice';
 const pageDetails: Record<StudioPage, { title: string; description: string }> = {
+  
   profile: {
     title: 'My profile',
     description: 'Your experience, professional links, and current resume, together in one place.',
